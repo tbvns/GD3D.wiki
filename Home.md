@@ -12,5 +12,9 @@ It may also be because some gradient triggers were not placed correctly, in that
 ## Why is my animation cut off ?
 It may be because you didn't export the entirety of it with blender, be sure to select all your frames in the OBJ animation export settings.
 You can also try to increase the `Place Delay`, it fixes a lot of those issue if they are not related to blender.
+## How do I export my animation to use it with this program ?
+If you use Blender, take a look at our [[blender]] section in the wiki. If not, try to search how to export your animation in a OBJ sequence in your 3d software.
+## How do I know what button does what ?
+Everything is explained in the [[what-button-does-what-?]] section of the wiki.
  
 
