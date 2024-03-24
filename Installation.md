@@ -18,7 +18,7 @@ This program requires the [WSLiveEditor mod](https://geode-sdk.org/mods/iandyhd3
   - ![image](https://github.com/tbvns/GD3D/assets/69420062/6185dac9-210c-4026-8cb2-93d92c652792)
 - Then click on the installation button, Wait a moment, then the button should turn pink with the "restart" label.
   - ![image](https://github.com/tbvns/GD3D/assets/69420062/85375a99-e528-4f55-8d94-20ddce349338)
-- Click on the restart label, and you should be done.
+- Click on the restart button, and you should be done.
   - ![image](https://github.com/tbvns/GD3D/assets/69420062/be90af5c-610d-42a3-ab7c-2b01d6f90a2a)
 
 `java -jar c://PATH/TO/APP.jar`
