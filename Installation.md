@@ -8,6 +8,7 @@ If java is installed correctly, you should be able to open the app like any othe
 If it isn't, you can open a terminal (On Windows: Win + R, and type CMD) and type 
 
 `java -jar c://PATH/TO/APP.jar`
+
 ## WSLiveEditor
 This program requires the [WSLiveEditor mod](https://geode-sdk.org/mods/iandyhd3.wsliveeditor/) for the [Geode SDK](https://geode-sdk.org/)
 - Start by [installing Geode](https://geode-sdk.org/install/)
