@@ -7,6 +7,7 @@ Be sure to enable the option to change your JAVA HOME during the installation pr
 If java is installed correctly, you should be able to open the app like any other file.
 If it isn't, you can open a terminal (On Windows: Win + R, and type CMD) and type 
 
+`java -jar c://PATH/TO/APP.jar`
 ## WSLiveEditor
 This program requires the [WSLiveEditor mod](https://geode-sdk.org/mods/iandyhd3.wsliveeditor/) for the [Geode SDK](https://geode-sdk.org/)
 - Start by [installing Geode](https://geode-sdk.org/install/)
@@ -20,5 +21,3 @@ This program requires the [WSLiveEditor mod](https://geode-sdk.org/mods/iandyhd3
   - ![image](https://github.com/tbvns/GD3D/assets/69420062/85375a99-e528-4f55-8d94-20ddce349338)
 - Click on the restart button, and you should be done.
   - ![image](https://github.com/tbvns/GD3D/assets/69420062/be90af5c-610d-42a3-ab7c-2b01d6f90a2a)
-
-`java -jar c://PATH/TO/APP.jar`
