@@ -1,2 +1,4 @@
-### GD3D's wiki
-If you need any help, find a bug or want to ask a question, feel free to open an issue.
+### GD3D
+#### Wiki
+This is GD3D's wiki, it contains various useful information on this tool.
+If you have any question, feel free to open an issue.
